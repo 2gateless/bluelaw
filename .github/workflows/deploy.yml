@@ -4,8 +4,8 @@ on:
   push:
     branches: ["main"]
   schedule:
-    # 매월 18일 09:00 KST (00:00 UTC)
-    - cron: "0 0 18 * *"
+    # 매월 3일, 18일 09:00 KST (00:00 UTC)
+    - cron: "0 0 3,18 * *"
   workflow_dispatch:
 
 permissions:
